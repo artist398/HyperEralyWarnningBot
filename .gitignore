@@ -3,6 +3,7 @@
 
 node_modules/
 views/
+logfiles/
 
 ecosystem.config.js
 README.md
